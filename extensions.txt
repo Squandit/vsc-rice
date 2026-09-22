@@ -1,0 +1,15 @@
+﻿batisteo.vscode-django@1.15.0
+catppuccin.catppuccin-vsc-icons@1.26.0
+donjayamanne.python-environment-manager@1.2.7
+donjayamanne.python-extension-pack@1.7.0
+enkia.tokyo-night@1.1.2
+kevinrose.vsc-python-indent@1.21.0
+mhutchie.git-graph@1.30.0
+ms-python.debugpy@2026.6.0
+ms-python.python@2026.4.0
+ms-python.vscode-pylance@2026.3.1
+ms-python.vscode-python-envs@1.36.0
+njpwerner.autodocstring@0.6.1
+oderwat.indent-rainbow@8.3.1
+ollama.ollama@0.0.9
+wholroyd.jinja@0.0.8
